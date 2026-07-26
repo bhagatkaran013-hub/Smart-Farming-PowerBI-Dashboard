@@ -97,7 +97,7 @@ This dashboard enables agricultural stakeholders to:
 
 ## 📷 Dashboard Preview
 
-> Add dashboard screenshots here.
+https://github.com/bhagatkaran013-hub/Smart-Farming-PowerBI-Dashboard/blob/main/Smart%20Farming%20Screenshot.png
 
 ---
 
